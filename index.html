@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookmarker App</title>
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Bookmarker 📚</h1>
+
+    <div class="form">
+      <input type="text" id="siteName" placeholder="Bookmark Name" />
+      <input type="url" id="siteUrl" placeholder="Website URL (https://...)" />
+      <button id="addBtn" class="addBtnClass">Add Bookmark</button>
+    </div>
+
+    <p id="errorMsg"></p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Index</th>
+          <th>Website Name</th>
+          <th>Visit</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+
+  <script src="js/index.js"></script>
+</body>
+
+</html>
